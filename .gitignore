@@ -1,0 +1,20 @@
+# Ignora i file di log
+*.log
+
+# Ignora i file temporanei
+*.tmp
+
+# Ignora i file di stato
+active_trade_state.json
+
+# Ignora i file del database
+trades_database.csv
+
+# Ignora la cartella dei modelli addestrati, se non vuoi condividerli
+models/
+
+# Ignora i dati sensibili delle impostazioni
+# Se il tuo file settings.py contiene dati sensibili (come password),
+# considera di non caricarlo. Se lo vuoi caricare, assicurati
+# di rimuovere i dati sensibili prima.
+# config/settings.py
